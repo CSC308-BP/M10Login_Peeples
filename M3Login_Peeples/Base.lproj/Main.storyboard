@@ -19,12 +19,18 @@
                             <textField opaque="NO" contentMode="scaleToFill" horizontalHuggingPriority="248" contentHorizontalAlignment="left" contentVerticalAlignment="center" borderStyle="bezel" placeholder="Username" textAlignment="natural" minimumFontSize="17" translatesAutoresizingMaskIntoConstraints="NO" id="kHk-lZ-LkY">
                                 <rect key="frame" x="16" y="182" width="361" height="28.666666666666657"/>
                                 <fontDescription key="fontDescription" type="system" pointSize="14"/>
-                                <textInputTraits key="textInputTraits"/>
+                                <textInputTraits key="textInputTraits" returnKeyType="next"/>
+                                <connections>
+                                    <outlet property="delegate" destination="BYZ-38-t0r" id="6xX-xy-Cv8"/>
+                                </connections>
                             </textField>
                             <textField opaque="NO" contentMode="scaleToFill" horizontalHuggingPriority="248" contentHorizontalAlignment="left" contentVerticalAlignment="center" borderStyle="bezel" placeholder="Password" textAlignment="natural" minimumFontSize="17" translatesAutoresizingMaskIntoConstraints="NO" id="qGn-e3-6gX">
                                 <rect key="frame" x="16" y="251.99999999999997" width="361" height="28.666666666666657"/>
                                 <fontDescription key="fontDescription" type="system" pointSize="14"/>
-                                <textInputTraits key="textInputTraits"/>
+                                <textInputTraits key="textInputTraits" returnKeyType="done"/>
+                                <connections>
+                                    <outlet property="delegate" destination="BYZ-38-t0r" id="ELa-XR-Gro"/>
+                                </connections>
                             </textField>
                             <button opaque="NO" contentMode="scaleToFill" contentHorizontalAlignment="center" contentVerticalAlignment="center" buttonType="system" lineBreakMode="middleTruncation" translatesAutoresizingMaskIntoConstraints="NO" id="KQu-8q-uFv">
                                 <rect key="frame" x="16" y="328" width="361" height="35"/>
@@ -78,6 +84,7 @@
                     </view>
                     <connections>
                         <outlet property="idTextField" destination="kHk-lZ-LkY" id="Lba-rY-kPK"/>
+                        <outlet property="loginButton" destination="KQu-8q-uFv" id="jxg-hT-CvL"/>
                         <outlet property="passwordTextField" destination="qGn-e3-6gX" id="fi3-MP-p36"/>
                         <outlet property="resultLabel" destination="SCf-am-O4Y" id="dEb-UG-Z8e"/>
                     </connections>
